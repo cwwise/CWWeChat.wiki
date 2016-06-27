@@ -1,5 +1,3 @@
-# XMPP实现
-
 ###配置xmpp
 * 直接使用`cocoaPod`来安装最方便。在`Podfile`中添加`pod 'XMPPFramework'`
 
@@ -66,10 +64,9 @@ func goOnline() {
 ```
 
 
-# XMPP消息发送和处理
+## XMPP消息发送和处理
 
-
-##消息发送
+###消息发送
 
 组装消息XML体，可以直接使用`XMPPMessage`这个类直接使用，消息回执可以查看`XMPPFramework-XEP_0184`中的两个类.
 
@@ -185,17 +182,12 @@ func sendMessage(content:String, toId:String, messageId:String) -> Bool {
 
 
 ##文件发送
-
-相关连接
-
 官方链接
 [XMPPFileTransfer](https://github.com/robbiehanson/XMPPFramework/blob/f9fa43e00f9669839f2b7050010d791109ebad4a/Extensions/FileTransfer/XMPPFileTransfer.h)
 
+备注:
 发送消息的Demo
 [GithubDemo](https://github.com/nplexity/xmpp-file-transfer-demo/blob/master/FileTransferDemo/TransferViewController.m)
 
-
-
-备注:
 [XMPPFramework](https://github.com/robbiehanson/XMPPFramework)
 
