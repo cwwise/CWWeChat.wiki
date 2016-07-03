@@ -9,7 +9,7 @@
 * 安装过程中，会出现设置域的画面。一般域设置类似URL那种。类似`chatimswift.com`这种。这个域后面都会用得上。
 * 管理员账号密码，直接设置admin，admin比较简单一点。
 
-安装完成之后呢，在应用程序中可以查看到安装好的ejabberd服务器。点击bin里面的start就可以启动了。
+安装完成之后呢，在应用程序中可以查看到安装好的ejabberd服务器。点击bin里面的start就可以启动了。需要登录管理员帐号，需要输入admin@ domain  doain就是上面设置的域。
 ![ejabberd-1](http://7xsvuf.com1.z0.glb.clouddn.com/2016-05-30-ejabberd-1.png)
 
 启动之后，出现这样的画面，表示启动成功。第一次启动的时候，会让你输入账号密码，
@@ -18,8 +18,8 @@
 进入之后，可以自己添加用户名密码
 ![ejabberd-3](http://7xsvuf.com1.z0.glb.clouddn.com/2016-05-30-ejabberd-3.png)
 
-##消息发送测试
-xmppclient有很多种类，根据自己的系统选择不同的客户端，Mac系统一般选择Aduim
+##客服端选择
+xmppclient有很多种类，根据自己的系统选择不同的客户端，Mac系统一般选择Aduim。
 
 ##备注
 XMPP的介绍，以及server和client的介绍
