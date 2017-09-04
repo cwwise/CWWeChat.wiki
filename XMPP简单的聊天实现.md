@@ -1,4 +1,4 @@
-## #配置xmpp
+### 配置xmpp
 * 直接使用`cocoaPod`来安装最方便。在`Podfile`中添加`pod 'XMPPFramework'`
 
 * 手动配置可以查看官方连接[官方链接](https://github.com/robbiehanson/XMPPFramework/wiki/GettingStarted_iOS)
