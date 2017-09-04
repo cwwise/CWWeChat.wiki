@@ -1,9 +1,9 @@
-###配置xmpp
+## #配置xmpp
 * 直接使用`cocoaPod`来安装最方便。在`Podfile`中添加`pod 'XMPPFramework'`
 
 * 手动配置可以查看官方连接[官方链接](https://github.com/robbiehanson/XMPPFramework/wiki/GettingStarted_iOS)
 
-###连接xmpp
+### 连接xmpp
 
 连接xmpp，需要创建`xmppStream`对象,并设置代理
 
@@ -66,7 +66,7 @@ func goOnline() {
 
 ## XMPP消息发送和处理
 
-###消息发送
+### 消息发送
 
 组装消息XML体，可以直接使用`XMPPMessage`这个类直接使用，消息回执可以查看`XMPPFramework-XEP_0184`中的两个类.
 
@@ -134,7 +134,7 @@ func sendMessage(content:String, toId:String, messageId:String) -> Bool {
 ```
 
 
-##消息
+## 消息
 
 输入消息的时候，会有两种类型的提示消息，一种是正在输入，一种是停止输入
 消息中的`from`和`to`均是消息发起者和消息的接收者
@@ -176,12 +176,12 @@ func sendMessage(content:String, toId:String, messageId:String) -> Bool {
 
 
 
-##其他资料
+## 其他资料
 
 [CocoaChina整理的资料](http://www.cocoachina.com/ios/20141219/10703.html)
 
 
-##文件发送
+## 文件发送
 官方链接
 [XMPPFileTransfer](https://github.com/robbiehanson/XMPPFramework/blob/f9fa43e00f9669839f2b7050010d791109ebad4a/Extensions/FileTransfer/XMPPFileTransfer.h)
 
